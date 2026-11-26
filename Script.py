@@ -202,9 +202,9 @@ Nᴀᴍᴇ - {}"""
 
 2️⃣ Check If The Movie You Requested Is Released In OTT.!!
 
-3️⃣ If You Need Help Contact The Support Group <a href=https://t.me/tmv_admin_bot">Admins</a> Will Help.
+3️⃣ If You Need Help Contact The Support Group <a href=https://t.me/tmv_admin_bot>Admins</a> Will Help.
 
-4️⃣ 𝖢𝗈𝗇𝗍𝖺𝖼𝗍 <a href=https://t.me/tmv_admin_bot">𝖠𝖽𝗆𝗂𝗇𝗌</a>, 𝖲𝗈 𝖳𝗁𝖾𝗒 𝖢𝖺𝗇 𝖠𝖽𝖽 𝖥𝗂𝗅𝖾𝗌 𝖳𝗈 𝖬𝗒 𝖣𝖺𝗍𝖺𝖻𝖺𝗌𝖾 !"""
+4️⃣ 𝖢𝗈𝗇𝗍𝖺𝖼𝗍 <a href=https://t.me/tmv_admin_bot>𝖠𝖽𝗆𝗂𝗇𝗌</a>, 𝖲𝗈 𝖳𝗁𝖾𝗒 𝖢𝖺𝗇 𝖠𝖽𝖽 𝖥𝗂𝗅𝖾𝗌 𝖳𝗈 𝖬𝗒 𝖣𝖺𝗍𝖺𝖻𝖺𝗌𝖾 !"""
 
     I_CUDNT = """‼️ FILE NOT FOUND  ‼️
 
@@ -212,7 +212,7 @@ Nᴀᴍᴇ - {}"""
 
 2️⃣ Check If The Movie You Requested Is Released In OTT.!!
 
-3️⃣ If You Need Help Contact The Support Group <a href=https://t.me/tmv_admin_bot">Admins</a> Will Help.
+3️⃣ If You Need Help Contact The Support Group <a href=https://t.me/tmv_admin_bot>Admins</a> Will Help.
 
 4️⃣ 𝖢𝗈𝗇𝗍𝖺𝖼𝗍 <a href=https://t.me/tmv_admin_bot">𝖠𝖽𝗆𝗂𝗇𝗌</a>, 𝖲𝗈 𝖳𝗁𝖾𝗒 𝖢𝖺𝗇 𝖠𝖽𝖽 𝖥𝗂𝗅𝖾𝗌 𝖳𝗈 𝖬𝗒 𝖣𝖺𝗍𝖺𝖻𝖺𝗌𝖾 !"""
 
@@ -222,9 +222,9 @@ Nᴀᴍᴇ - {}"""
 
 2️⃣ Check If The Movie You Requested Is Released In OTT.!!
 
-3️⃣ If You Need Help Contact The Support Group <a href=https://t.me/tmv_admin_bot">Admins</a> Will Help.
+3️⃣ If You Need Help Contact The Support Group <a href=https://t.me/tmv_admin_bot>Admins</a> Will Help.
 
-4️⃣ 𝖢𝗈𝗇𝗍𝖺𝖼𝗍 <a href=https://t.me/tmv_admin_bot">𝖠𝖽𝗆𝗂𝗇𝗌</a>, 𝖲𝗈 𝖳𝗁𝖾𝗒 𝖢𝖺𝗇 𝖠𝖽𝖽 𝖥𝗂𝗅𝖾𝗌 𝖳𝗈 𝖬𝗒 𝖣𝖺𝗍𝖺𝖻𝖺𝗌𝖾 !"""
+4️⃣ 𝖢𝗈𝗇𝗍𝖺𝖼𝗍 <a href=https://t.me/tmv_admin_bot>𝖠𝖽𝗆𝗂𝗇𝗌</a>, 𝖲𝗈 𝖳𝗁𝖾𝗒 𝖢𝖺𝗇 𝖠𝖽𝖽 𝖥𝗂𝗅𝖾𝗌 𝖳𝗈 𝖬𝗒 𝖣𝖺𝗍𝖺𝖻𝖺𝗌𝖾 !"""
 
     MVE_NT_FND = """ᴍᴏᴠɪᴇ ɴᴏᴛ ꜰᴏᴜɴᴅ ɪɴ ᴅᴀᴛᴀʙᴀꜱᴇ..."""
 
